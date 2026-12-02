@@ -1,5 +1,5 @@
 
-/*We use console's log methos to print any thing to screen*/
+/*We use console's log method to print any thing to screen*/
 console.log("Hi bonjour") // Double quotation marks
 console.log('Guten Morgen') // Single quotation marks
 console.log(2) // 2

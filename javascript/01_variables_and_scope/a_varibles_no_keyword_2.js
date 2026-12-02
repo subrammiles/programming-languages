@@ -1,14 +1,4 @@
-/*Without var and let keyword*/
-s = 2; 
-// If you do not add any keyword ,var or let or const ,it is a global.
-// However ,a value must be assigned to it
-console.log(s)
 
-/*
-s;
-s=2
-//The above declaration gives ERROR
-*/
 
 
 //////////////////////////////////////////////////////
@@ -21,10 +11,8 @@ function myFunc(){
 myFunc(); //This function must be called to make the myMessage global
 console.log(myMessage) //After calling the function myMessage becomes global
 
-
-
-     
-
-
-
-
+/*
+If you do not call the function myFunc() then you will get the following error because
+myMessage is not global
+Uncaught ReferenceError ReferenceError: myMessage is not defined
+*/
